@@ -1,0 +1,35 @@
+{
+    "name": "portfolio-client",
+    "version": "0.0.1",
+    "description": "Treyvon Whitaker's Portfolio Website client",
+    "homepage": "https://github.com/ixione-projects/portfolio#readme",
+    "bugs": {
+        "url": "https://github.com/ixione-projects/portfolio/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ixione-projects/portfolio.git"
+    },
+    "license": "MIT",
+    "author": "Treyvon Whitaker <ixione.dev@gmail.com>",
+    "type": "module",
+    "scripts": {
+        "clean": "rm -r ./build",
+        "build": "bun run build.ts",
+        "build:watch": "bun run build.ts --watch ./src",
+        "start": "vite",
+        "test": "bun test"
+    },
+    "private": true,
+    "devDependencies": {
+        "@types/bun": "latest",
+        "prettier": "^3.7.4"
+    },
+    "peerDependencies": {
+        "typescript": "^5"
+    },
+    "dependencies": {
+        "tslib": "^2.8.1",
+        "vite": "^7.3.1"
+    }
+}
